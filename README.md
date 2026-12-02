@@ -1,48 +1,54 @@
 <!-- ╔══════════════════════════════════════════════════════════════╗ -->
 <!-- ║                     TOMI PRASTIYO                          ║ -->
-<!-- ║              GitHub Profile — Sakura Edition                ║ -->
+<!-- ║      GitHub Profile — 結城友奈は勇者である (Mankai Edition)    ║ -->
 <!-- ╚══════════════════════════════════════════════════════════════╝ -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:FFB7C5,50:FF69B4,100:C77DFF&height=260&section=header&text=Tomi%20Prastiyo&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Anime%20Enthusiast&descSize=15&descAlignY=58&descColor=ffffffcc" width="100%"/>
+  <img src="./assets/hero-banner.svg" alt="Tomi Prastiyo — 結城友奈は勇者である Hero Club Banner" width="100%" />
 </div>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/tomi-prastiyo/"><img src="https://img.shields.io/badge/LinkedIn-ff69b4?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <img width="5" />
-  <a href="https://wakatime.com/@tomipr"><img src="https://img.shields.io/badge/WakaTime-ff8fc8?style=for-the-badge&logo=wakatime&logoColor=white" /></a>
-  <img width="5" />
-  <a href="https://github.com/tomi-prastiyo"><img src="https://img.shields.io/badge/GitHub-c77dff?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tomi-prastiyo&style=flat-square&color=ff69b4&label=visitors" />
-  <img width="4" />
-  <img src="https://img.shields.io/github/followers/tomi-prastiyo?label=Followers&style=flat-square&color=ff8fc8&labelColor=2a2a2e" />
-  <img width="4" />
-  <img src="https://img.shields.io/github/stars/tomi-prastiyo?label=Stars&style=flat-square&color=c77dff&labelColor=2a2a2e&affiliations=OWNER" />
-</p>
 
 <br>
 
-<!-- ─────────────────── ABOUT ─────────────────── -->
+<div align="center">
+  <a href="https://github.com/tomi-prastiyo">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1100&color=EBBCBA&center=true&vCenter=true&width=680&height=44&lines=%F0%9F%8C%B8%20%E7%B5%90%E5%9F%8E%E5%8F%8B%E5%A5%88%E3%81%AF%E5%8B%87%E8%80%85%E3%81%A7%E3%81%82%E3%82%8B%20%E2%80%94%20%E6%BA%80%E9%96%8B%20(In%20Full%20Bloom)%3B%E2%9A%A1%20Full%20Stack%20Developer%20%7C%20JS%20%C2%B7%20TS%20%C2%B7%20React%20%C2%B7%20Go%3B%E2%9A%94%EF%B8%8F%20%E5%8B%87%E8%80%85%E9%83%A8%E4%BA%94%E7%AE%87%E6%9D%A1%3A%20%E3%81%AA%E3%81%9B%E3%81%B0%E5%A4%A7%E6%8A%B5%E3%81%AA%E3%82%93%E3%81%A8%E3%81%8B%E3%81%AA%E3%82%8B%EF%BC%81%3B%F0%9F%8E%A7%20Debugging%20with%20anime%20OST%20playing..." alt="Typing SVG" />
+  </a>
+</div>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/tomi-prastiyo/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-ff7eb3?style=for-the-badge&logo=linkedin&logoColor=191724" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://wakatime.com/@tomipr"><img src="https://img.shields.io/badge/WakaTime-9ccfd8?style=for-the-badge&logo=wakatime&logoColor=191724" alt="WakaTime" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/tomi-prastiyo"><img src="https://img.shields.io/badge/GitHub-c4a7e7?style=for-the-badge&logo=github&logoColor=191724" alt="GitHub" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=tomi-prastiyo&style=flat-square&color=ebbcba&label=visitors&labelColor=191724" alt="Profile Visitors" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/github/followers/tomi-prastiyo?label=Followers&style=flat-square&color=9ccfd8&labelColor=191724" alt="GitHub Followers" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/github/stars/tomi-prastiyo?label=Stars&style=flat-square&color=c4a7e7&labelColor=191724&affiliations=OWNER" alt="GitHub Stars" />
+</p>
+
+<div align="center">
+  <img src="./assets/mankai-divider.svg" alt="Sakura Divider" width="100%" />
+</div>
+
+<!-- ─────────────────── ABOUT & STATUS ─────────────────── -->
 
 <table>
 <tr>
 <td width="55%" valign="top">
 
-### 🌸 &nbsp;About Me
+### 🌸 &nbsp;About Me — 勇者プロフィール
 
 I'm a passionate **Full Stack Developer** who builds scalable web applications with modern technology stacks.
 
-My approach: turn complex problems into **simple, beautiful, and intuitive** solutions.
+My approach: turn complex problems into **simple, beautiful, and intuitive** solutions — guided by the resilience of the Sanshu Hero Club.
 
-Off-screen, I'm deep into anime, novels, and manga — the creative fuel behind my designs.
+Off-screen, I'm deep into **anime, novels, and manga** — the creative fuel behind my interfaces and designs.
 
 </td>
 <td width="45%" valign="top">
 
-### 🎯 &nbsp;Quick Facts
+### 🎯 &nbsp;Hero Terminal Status
 
 🔭 &nbsp; Working on **Full Stack Projects** <br>
 🌱 &nbsp; Exploring **Go** & **System Design** <br>
@@ -55,148 +61,135 @@ Off-screen, I'm deep into anime, novels, and manga — the creative fuel behind 
 </tr>
 </table>
 
-<br>
+<!-- ─────────────────── HERO CLUB TENETS ─────────────────── -->
 
-<!-- ─────────────────── FAVORITE GAME ─────────────────── -->
+### 📜 &nbsp;勇者部五箇条 — Engineering Creed
+
+| No. | 勇者部五箇条 (Hero Club Tenet) | Dev Philosophy |
+| :-: | :--- | :--- |
+| **一** | **挨拶はきちんと** *(Greet properly)* | Clear PR descriptions, kind code reviews, and thoughtful documentation. |
+| **二** | **なるべく諦めない** *(Try not to give up)* | Patient root-cause debugging and resilient system architecture. |
+| **三** | **よく寝て、よく食べる** *(Sleep well & eat well)* | Sustainable engineering pace and maintainable codebases. |
+| **四** | **悩んだら相談** *(Consult when troubled)* | Open collaboration, pairing, and asking early when blocked. |
+| **五** | **なせば大抵なんとかなる** *(If you try, things will work out)* | Ship iteratively, learn fast, and push toward **満開 (Full Bloom)**. |
+
+<div align="center">
+  <img src="./assets/mankai-divider.svg" alt="Sakura Divider" width="100%" />
+</div>
+
+<!-- ─────────────────── FAVORITE TITLE ─────────────────── -->
 
 <div align="center">
 
-### 🎮 &nbsp;My Favorite Games
+### 🎮 &nbsp;Favorite Title — 推し作品
 
 <br>
 
-<table>
-<tr>
-<td width="50%" align="center" valign="middle">
-  <img src="https://www.gematsu.com/wp-content/uploads/2023/03/Yuki-Yuna-is-a-Hero-PS4-Switch_03-21-23.jpg" alt="Yuki Yuna is a Hero" width="500" />
-</td>
-<td width="50%" valign="middle">
+<img src="./assets/yuyuyu-card.svg" alt="結城友奈は勇者である — Yuki Yuna is a Hero" width="92%" />
 
-**結城友奈は勇者である** <br>
-<sub>Yuki Yuna is a Hero</sub>
+<br><br>
 
-<br>
-
-<img src="https://img.shields.io/badge/PS4-003791?style=flat-square&logo=playstation&logoColor=white" />
-<img src="https://img.shields.io/badge/Switch-E60012?style=flat-square&logo=nintendo-switch&logoColor=white" />
-
-<img src="https://img.shields.io/badge/Visual_Novel-ff69b4?style=flat-square" />
-<img src="https://img.shields.io/badge/RPG-c77dff?style=flat-square" />
-<img src="https://img.shields.io/badge/★★★★★-ffb7c5?style=flat-square" />
-
-<br>
-
-> _🌸 "満開" — In full bloom_ 🌸
-
-</td>
-</tr>
-</table>
+> 🌸 _「満開」 — In full bloom._ 🌸
 
 </div>
 
-<br>
+<div align="center">
+  <img src="./assets/mankai-divider.svg" alt="Sakura Divider" width="100%" />
+</div>
 
-<!-- ─────────────────── TECH STACK ─────────────────── -->
+<!-- ─────────────────── TECH ARSENAL ─────────────────── -->
 
 <div align="center">
 
-### 🛠️ &nbsp;Tech Arsenal
+### ⚔️ &nbsp;Hero Arsenal — 勇者の装備
 
 <br>
 
 **`Languages`**
 
-<img src="https://techstack-generator.vercel.app/js-icon.svg" width="42" />&nbsp;&nbsp;
-<img src="https://techstack-generator.vercel.app/ts-icon.svg" width="42" />&nbsp;&nbsp;
-<img src="https://techstack-generator.vercel.app/python-icon.svg" width="42" />&nbsp;&nbsp;
-<img src="https://techstack-generator.vercel.app/csharp-icon.svg" width="42" />&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" width="42" />
+<img src="https://skillicons.dev/icons?i=js,ts,py,cs,go&theme=dark" alt="Languages: JavaScript, TypeScript, Python, C#, Go" />
 
-<br>
+<br><br>
 
 **`Frameworks & Runtime`**
 
-<img src="https://techstack-generator.vercel.app/react-icon.svg" width="42" />&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="42" />&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="42" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,nextjs&theme=dark" alt="Frameworks & Runtime: React, Node.js, Next.js" />
 
-<br>
+<br><br>
 
 **`DevOps & Tools`**
 
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" width="42" />&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" />&nbsp;&nbsp;
-<img src="https://techstack-generator.vercel.app/github-icon.svg" width="42" />&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="42" />&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="42" />
+<img src="https://skillicons.dev/icons?i=docker,git,github,postgres,vscode&theme=dark" alt="DevOps & Tools: Docker, Git, GitHub, PostgreSQL, VS Code" />
 
 </div>
 
-<br><br>
+<div align="center">
+  <img src="./assets/mankai-divider.svg" alt="Sakura Divider" width="100%" />
+</div>
 
-<!-- ─────────────────── GITHUB STATS ─────────────────── -->
+<!-- ─────────────────── GITHUB ANALYTICS ─────────────────── -->
 
 <div align="center">
 
-### 📊 &nbsp;GitHub Analytics
+### 📊 &nbsp;Jukai Observation — GitHub Analytics
 
 <br>
 
 <a href="https://github.com/tomi-prastiyo">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tomi-prastiyo&theme=github_dark" />
-</a>
-<img width="4" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tomi-prastiyo&theme=rose_pine" alt="GitHub Stats" />
+</a>&nbsp;&nbsp;
 <a href="https://github.com/tomi-prastiyo">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tomi-prastiyo&theme=github_dark" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tomi-prastiyo&theme=rose_pine" alt="Repos per Language" />
 </a>
 
 <br><br>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tomi-prastiyo&theme=github_dark" width="70%" />
+<a href="https://github.com/tomi-prastiyo">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tomi-prastiyo&theme=rose_pine" alt="GitHub Profile Details & Contribution Graph" width="85%" />
+</a>
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=tomi-prastiyo&background=0d1117&ring=ff8fc8&fire=ff69b4&currStreakLabel=ffb7c5&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=6e7681&border=30363d&stroke=30363d" />
+<a href="https://github.com/tomi-prastiyo">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tomi-prastiyo&theme=rose_pine&utcOffset=7" alt="Productive Time" width="46%" />
+</a>&nbsp;&nbsp;
+<a href="https://github.com/tomi-prastiyo">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tomi-prastiyo&theme=rose_pine" alt="Most Commit Language" width="46%" />
+</a>
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=tomi-prastiyo&background=191724&ring=ebbcba&fire=ff7eb3&currStreakLabel=ebbcba&sideLabels=e0def4&currStreakNum=e0def4&sideNums=e0def4&dates=908caa&border=26233a&stroke=26233a" alt="GitHub Streak Stats" />
 
 </div>
 
-<br>
+<div align="center">
+  <img src="./assets/mankai-divider.svg" alt="Sakura Divider" width="100%" />
+</div>
 
-<!-- ─────────────────── WAKATIME ─────────────────── -->
+<!-- ─────────────────── WAKATIME TELEMETRY ─────────────────── -->
 
 <div align="center">
 
-### ⏱️ &nbsp;WakaTime Stats
+### ⏱️ &nbsp;Hero Club Log — WakaTime Coding Telemetry
 
 <br>
 
 <a href="https://wakatime.com/@tomipr">
-  <img src="https://img.shields.io/badge/WakaTime-%40tomipr-ff8fc8?style=for-the-badge&logo=wakatime&logoColor=white" />
+  <img src="https://img.shields.io/badge/WakaTime-%40tomipr-ebbcba?style=for-the-badge&logo=wakatime&logoColor=191724" alt="WakaTime @tomipr" />
 </a>
 
 <br><br>
 
 <a href="https://wakatime.com/@tomipr">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tomi-prastiyo&theme=github_dark&utcOffset=7" width="45%" />
+  <img src="./assets/wakatime-overview.svg" alt="WakaTime Coding Overview — All-Time Stats & Top Languages" width="92%" />
 </a>
-<img width="4" />
+
+<br><br>
+
 <a href="https://wakatime.com/@tomipr">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tomi-prastiyo&theme=github_dark" width="45%" />
+  <img src="./assets/wakatime-breakdown.svg" alt="WakaTime Activity Categories, Editors & OS" width="92%" />
 </a>
-
-</div>
-
-<br>
-
-<!-- ─────────────────── ACTIVITY GRAPH ─────────────────── -->
-
-<div align="center">
-
-### 📈 &nbsp;Activity
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tomi-prastiyo&bg_color=0d1117&color=c9d1d9&line=ff8fc8&point=ff69b4&area=true&area_color=ff69b420&hide_border=false&custom_title=Contribution%20Graph&title_color=ff8fc8&radius=6" width="100%" />
 
 </div>
 
@@ -205,11 +198,5 @@ Off-screen, I'm deep into anime, novels, and manga — the creative fuel behind 
 <!-- ─────────────────── FOOTER ─────────────────── -->
 
 <div align="center">
-
-_🌸 ありがとうございます — Thank you for stopping by! 🌸_
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C77DFF,50:FF69B4,100:FFB7C5&height=100&section=footer" width="100%"/>
-
+  <img src="./assets/hero-footer.svg" alt="ありがとうございます — Hero Club Footer" width="100%" />
 </div>

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" width="920" height="250" role="img" aria-label="WakaTime Activity Categories, Editors and Operating System">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191724"/>
+      <stop offset="100%" stop-color="#1f1d2e"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ebbcba" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#c4a7e7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#9ccfd8" stop-opacity="0.65"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="916" height="246" rx="16"/>
+    </clipPath>
+    <clipPath id="catBarClip">
+      <rect x="36" y="90" width="398" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="920" height="250" fill="url(#bgGrad)"/>
+
+    <!-- Top Terminal Bar -->
+    <rect x="0" y="0" width="920" height="40" fill="#13111c"/>
+    <line x1="0" y1="40" x2="920" y2="40" stroke="#26233a" stroke-width="1"/>
+    <circle cx="24" cy="20" r="5" fill="#eb6f92"/>
+    <circle cx="42" cy="20" r="5" fill="#f6c177"/>
+    <circle cx="60" cy="20" r="5" fill="#7bd88f"/>
+    <text x="80" y="24" class="mono" font-size="12" fill="#e0def4" letter-spacing="0.6">ACTIVITY &amp; ENVIRONMENT // 活動内訳と装備環境</text>
+
+    <rect x="668" y="9" width="232" height="22" rx="11" fill="#26233a" stroke="#9ccfd8" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="784" y="24" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#9ccfd8">MAIN WEAPON: Go (47.3%)</text>
+
+    <!-- Left Panel: Activity Categories -->
+    <rect x="18" y="54" width="434" height="180" rx="12" fill="#13111c" stroke="#26233a" stroke-width="1.2"/>
+    <text x="36" y="76" class="mono" font-size="11.5" font-weight="700" fill="#ebbcba" letter-spacing="0.8">活動内訳 — ACTIVITY CATEGORIES</text>
+
+    <rect x="36" y="90" width="398" height="10" rx="5" fill="#1f1d2e"/>
+    <g clip-path="url(#catBarClip)">
+      <rect x="36.0" y="90" width="293.7" height="10" fill="#ff7eb3"/>
+      <rect x="329.7" y="90" width="66.9" height="10" fill="#f6c177"/>
+      <rect x="396.6" y="90" width="34.9" height="10" fill="#c4a7e7"/>
+      <rect x="431.5" y="90" width="1.8" height="10" fill="#9ccfd8"/>
+      <rect x="433.3" y="90" width="0.7" height="10" fill="#7bd88f"/>
+    </g>
+
+    <g>
+      <circle cx="42" cy="120" r="4.5" fill="#ff7eb3"/>
+      <text x="56" y="124" class="sans" font-size="12.5" font-weight="600" fill="#e0def4">Coding</text>
+      <text x="378" y="124" text-anchor="end" class="mono" font-size="11.5" fill="#908caa">1,725 hrs 54 mins</text>
+      <text x="434" y="124" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#ff7eb3">73.8%</text>
+    </g>
+    <g>
+      <circle cx="42" cy="142" r="4.5" fill="#f6c177"/>
+      <text x="56" y="146" class="sans" font-size="12.5" font-weight="600" fill="#e0def4">Debugging</text>
+      <text x="378" y="146" text-anchor="end" class="mono" font-size="11.5" fill="#908caa">393 hrs 15 mins</text>
+      <text x="434" y="146" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#f6c177">16.8%</text>
+    </g>
+    <g>
+      <circle cx="42" cy="164" r="4.5" fill="#c4a7e7"/>
+      <text x="56" y="168" class="sans" font-size="12.5" font-weight="600" fill="#e0def4">AI Coding</text>
+      <text x="378" y="168" text-anchor="end" class="mono" font-size="11.5" fill="#908caa">204 hrs 57 mins</text>
+      <text x="434" y="168" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#c4a7e7">8.8%</text>
+    </g>
+    <g>
+      <circle cx="42" cy="186" r="4.5" fill="#9ccfd8"/>
+      <text x="56" y="190" class="sans" font-size="12.5" font-weight="600" fill="#e0def4">Writing Docs</text>
+      <text x="378" y="190" text-anchor="end" class="mono" font-size="11.5" fill="#908caa">10 hrs 38 mins</text>
+      <text x="434" y="190" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#9ccfd8">0.5%</text>
+    </g>
+    <g>
+      <circle cx="42" cy="208" r="4.5" fill="#7bd88f"/>
+      <text x="56" y="212" class="sans" font-size="12.5" font-weight="600" fill="#e0def4">Writing Tests</text>
+      <text x="378" y="212" text-anchor="end" class="mono" font-size="11.5" fill="#908caa">4 hrs 6 mins</text>
+      <text x="434" y="212" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#7bd88f">0.2%</text>
+    </g>
+
+    <!-- Right Panel: Editors & OS -->
+    <rect x="468" y="54" width="434" height="180" rx="12" fill="#13111c" stroke="#26233a" stroke-width="1.2"/>
+    <text x="486" y="76" class="mono" font-size="11.5" font-weight="700" fill="#9ccfd8" letter-spacing="0.8">装備環境 — EDITORS &amp; SYSTEM</text>
+
+    <g>
+      <text x="486" y="104" class="sans" font-size="12.5" font-weight="600" fill="#e0def4">VS Code</text>
+      <rect x="602" y="96" width="110" height="8" rx="4" fill="#1f1d2e"/>
+      <rect x="602" y="96" width="110.0" height="8" rx="4" fill="#9ccfd8"/>
+      <text x="830" y="104" text-anchor="end" class="mono" font-size="11" fill="#908caa">2,245 hrs 18 mins</text>
+      <text x="884" y="104" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#9ccfd8">96.0%</text>
+    </g>
+    <g>
+      <text x="486" y="128" class="sans" font-size="12.5" font-weight="600" fill="#e0def4">Antigravity IDE</text>
+      <rect x="602" y="120" width="110" height="8" rx="4" fill="#1f1d2e"/>
+      <rect x="602" y="120" width="5.0" height="8" rx="4" fill="#ff7eb3"/>
+      <text x="830" y="128" text-anchor="end" class="mono" font-size="11" fill="#908caa">86 hrs 29 mins</text>
+      <text x="884" y="128" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#ff7eb3">3.7%</text>
+    </g>
+    <g>
+      <text x="486" y="152" class="sans" font-size="12.5" font-weight="600" fill="#e0def4">Antigravity</text>
+      <rect x="602" y="144" width="110" height="8" rx="4" fill="#1f1d2e"/>
+      <rect x="602" y="144" width="5.0" height="8" rx="4" fill="#c4a7e7"/>
+      <text x="830" y="152" text-anchor="end" class="mono" font-size="11" fill="#908caa">7 hrs 8 mins</text>
+      <text x="884" y="152" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#c4a7e7">0.3%</text>
+    </g>
+
+    <line x1="486" y1="173" x2="884" y2="173" stroke="#26233a" stroke-width="1"/>
+
+    <text x="486" y="196" class="mono" font-size="11.5" fill="#908caa">▸ Operating System</text>
+    <text x="884" y="196" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#e0def4">Windows <tspan fill="#7bd88f">(99.99%)</tspan> <tspan fill="#908caa">• 2,339 hrs 5 mins</tspan></text>
+
+    <text x="486" y="218" class="mono" font-size="11.5" fill="#908caa">▸ Active Consistency</text>
+    <text x="884" y="218" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#f6c177">77.7% <tspan fill="#908caa">(799 / 1,028 days)</tspan></text>
+  </g>
+
+  <rect x="2" y="2" width="916" height="246" rx="16" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>

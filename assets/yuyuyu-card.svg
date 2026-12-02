@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290" role="img" aria-label="結城友奈は勇者である — Favorite Title Card">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191724"/>
+      <stop offset="100%" stop-color="#1f1d2e"/>
+    </linearGradient>
+
+    <radialGradient id="jukaiPanel" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#352047"/>
+      <stop offset="65%" stop-color="#191326"/>
+      <stop offset="100%" stop-color="#13111c"/>
+    </radialGradient>
+
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ebbcba" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#c4a7e7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#9ccfd8" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <linearGradient id="bloomProgress" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff7eb3"/>
+      <stop offset="30%" stop-color="#9ccfd8"/>
+      <stop offset="60%" stop-color="#f6c177"/>
+      <stop offset="80%" stop-color="#7bd88f"/>
+      <stop offset="100%" stop-color="#c4a7e7"/>
+    </linearGradient>
+
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="panelClip">
+      <rect x="2" y="2" width="916" height="286" rx="16"/>
+    </clipPath>
+
+    <path id="heroPetal" d="M 0,0 C -14,-18 -19,-49 -6,-65 L 0,-55 L 6,-65 C 19,-49 14,-18 0,0 Z"/>
+    <path id="miniDrift" d="M 0,-7 C 4,-5 6,-1 3,4 C 1,7 0,7 0,7 C 0,7 -1,7 -3,4 C -6,-1 -4,-5 0,-7 Z"/>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace; }
+
+    @keyframes rotCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes rotCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes floatSlow {
+      0% { transform: translate(0px, -10px) rotate(0deg); opacity: 0; }
+      20% { opacity: 0.85; }
+      85% { opacity: 0.7; }
+      100% { transform: translate(-25px, 210px) rotate(180deg); opacity: 0; }
+    }
+    @keyframes statusPulse {
+      0%, 100% { opacity: 0.75; }
+      50% { opacity: 1; }
+    }
+
+    .seal-cw { transform-origin: 175px 152px; animation: rotCW 36s linear infinite; }
+    .seal-ccw { transform-origin: 175px 152px; animation: rotCCW 26s linear infinite; }
+    .d1 { animation: floatSlow 7.5s linear infinite; animation-delay: -1s; }
+    .d2 { animation: floatSlow 9.2s linear infinite; animation-delay: -4s; }
+    .d3 { animation: floatSlow 8.4s linear infinite; animation-delay: -6.2s; }
+    .pulse { animation: statusPulse 2.4s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#panelClip)">
+    <!-- Card Background -->
+    <rect width="920" height="290" fill="url(#cardBg)"/>
+
+    <!-- Top Terminal Bar -->
+    <rect x="0" y="0" width="920" height="40" fill="#13111c"/>
+    <line x1="0" y1="40" x2="920" y2="40" stroke="#26233a" stroke-width="1"/>
+
+    <circle cx="24" cy="20" r="5" fill="#eb6f92"/>
+    <circle cx="42" cy="20" r="5" fill="#f6c177"/>
+    <circle cx="60" cy="20" r="5" fill="#7bd88f"/>
+    <text x="80" y="24" class="mono" font-size="12" fill="#908caa" letter-spacing="0.8">SHINJU-SAMA TERMINAL // 勇者アプリ v2.0</text>
+
+    <!-- Status Pill -->
+    <rect x="758" y="9" width="142" height="22" rx="11" fill="#26233a" stroke="#ebbcba" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="774" cy="20" r="4" fill="#ff7eb3" class="pulse"/>
+    <text x="786" y="24" class="mono" font-size="11" font-weight="700" fill="#ebbcba">STATUS: 満開</text>
+
+    <!-- Left Showcase Panel -->
+    <rect x="16" y="54" width="318" height="220" rx="12" fill="url(#jukaiPanel)" stroke="#26233a" stroke-width="1.2"/>
+
+    <!-- Sacred Seal Concentric Circles -->
+    <circle cx="175" cy="152" r="88" fill="none" stroke="#c4a7e7" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="5 6" class="seal-ccw"/>
+    <circle cx="175" cy="152" r="70" fill="none" stroke="#ebbcba" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="175" cy="152" r="46" fill="none" stroke="#f6c177" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="2 4"/>
+
+    <!-- 5-Petal Hero Club Crest (each petal tinted to a member color) -->
+    <g class="seal-cw" filter="url(#glow)">
+      <g transform="translate(175, 152)">
+        <use href="#heroPetal" fill="#ff7eb3" fill-opacity="0.88" stroke="#ffe6f0" stroke-opacity="0.4" transform="rotate(0)"/>
+        <use href="#heroPetal" fill="#9ccfd8" fill-opacity="0.88" stroke="#e0def4" stroke-opacity="0.4" transform="rotate(72)"/>
+        <use href="#heroPetal" fill="#f6c177" fill-opacity="0.88" stroke="#fff4cc" stroke-opacity="0.4" transform="rotate(144)"/>
+        <use href="#heroPetal" fill="#7bd88f" fill-opacity="0.88" stroke="#e0def4" stroke-opacity="0.4" transform="rotate(216)"/>
+        <use href="#heroPetal" fill="#eb6f92" fill-opacity="0.88" stroke="#ffe6f0" stroke-opacity="0.4" transform="rotate(288)"/>
+        <circle cx="0" cy="0" r="10" fill="#f6c177"/>
+        <circle cx="0" cy="0" r="4.5" fill="#fffaf0"/>
+      </g>
+    </g>
+
+    <!-- Drifting Mini Petals in Left Panel -->
+    <g fill="#ff7eb3" fill-opacity="0.75">
+      <use href="#miniDrift" x="95" y="54" class="d1"/>
+      <use href="#miniDrift" x="235" y="54" class="d2"/>
+      <use href="#miniDrift" x="180" y="54" class="d3"/>
+    </g>
+
+    <!-- Caption inside Left Panel -->
+    <text x="175" y="258" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#ebbcba" letter-spacing="1.4">「満開」 — IN FULL BLOOM</text>
+
+    <!-- Right Info Panel -->
+    <g transform="translate(356, 62)">
+      <text x="0" y="26" class="sans" font-size="27" font-weight="800" fill="#ffffff" letter-spacing="0.8">結城友奈は勇者である</text>
+      <text x="0" y="51" class="sans" font-size="14" font-weight="600" fill="#9ccfd8" letter-spacing="0.4">Yuki Yuna is a Hero  —  讃州中学勇者部コレクション</text>
+
+      <!-- Native SVG Badges -->
+      <g transform="translate(0, 68)" class="mono" font-size="11" font-weight="700">
+        <rect x="0" y="0" width="54" height="22" rx="6" fill="#003791"/>
+        <text x="27" y="15" text-anchor="middle" fill="#ffffff">PS4</text>
+
+        <rect x="62" y="0" width="124" height="22" rx="6" fill="#b80014"/>
+        <text x="124" y="15" text-anchor="middle" fill="#ffffff">Nintendo Switch</text>
+
+        <rect x="194" y="0" width="104" height="22" rx="6" fill="#26233a" stroke="#ff7eb3" stroke-opacity="0.6"/>
+        <text x="246" y="15" text-anchor="middle" fill="#ff7eb3">Visual Novel</text>
+
+        <rect x="306" y="0" width="54" height="22" rx="6" fill="#26233a" stroke="#c4a7e7" stroke-opacity="0.6"/>
+        <text x="333" y="15" text-anchor="middle" fill="#c4a7e7">RPG</text>
+      </g>
+
+      <!-- Terminal Info Block -->
+      <rect x="0" y="106" width="538" height="86" rx="10" fill="#13111c" stroke="#26233a" stroke-width="1"/>
+      <g class="mono" font-size="12.5">
+        <text x="16" y="131" fill="#908caa">▸ 所属 / Club   :</text>
+        <text x="155" y="131" fill="#e0def4">讃州中学 勇者部 (Sanshu Hero Club)</text>
+
+        <text x="16" y="155" fill="#908caa">▸ 評価 / Rating :</text>
+        <text x="155" y="155" fill="#f6c177">★ ★ ★ ★ ★  <tspan fill="#908caa">(Masterpiece)</tspan></text>
+
+        <text x="16" y="179" fill="#908caa">▸ 名言 / Creed  :</text>
+        <text x="155" y="179" fill="#ebbcba">「なせば大抵なんとかなる！」</text>
+      </g>
+
+      <!-- Bottom Club Resonance Bar -->
+      <text x="0" y="210" class="mono" font-size="10.5" fill="#908caa" letter-spacing="0.8">HERO CLUB RESONANCE (勇者部連携)</text>
+      <rect x="195" y="203" width="343" height="6" rx="3" fill="#13111c" stroke="#26233a"/>
+      <rect x="196" y="204" width="341" height="4" rx="2" fill="url(#bloomProgress)"/>
+    </g>
+  </g>
+
+  <!-- Outer Card Frame -->
+  <rect x="2" y="2" width="916" height="286" rx="16" fill="none" stroke="url(#cardBorder)" stroke-width="1.5"/>
+</svg>

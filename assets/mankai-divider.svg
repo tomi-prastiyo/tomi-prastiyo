@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 36" width="1000" height="36" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="leftLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ebbcba" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#c4a7e7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ff7eb3" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="rightLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff7eb3" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#c4a7e7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#9ccfd8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sakuraTint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd1e6"/>
+      <stop offset="100%" stop-color="#ff7eb3"/>
+    </linearGradient>
+    <path id="miniPetal" d="M 0,0 C -3,-4 -4,-10 -1,-13 L 0,-11 L 1,-13 C 4,-10 3,-4 0,0 Z"/>
+  </defs>
+
+  <!-- Fading Divider Lines -->
+  <rect x="40" y="17.2" width="424" height="1.6" rx="0.8" fill="url(#leftLine)"/>
+  <rect x="536" y="17.2" width="424" height="1.6" rx="0.8" fill="url(#rightLine)"/>
+
+  <!-- Flanking Sparkle Diamonds -->
+  <path d="M 474,18 L 478,14 L 482,18 L 478,22 Z" fill="#9ccfd8" fill-opacity="0.85"/>
+  <path d="M 518,18 L 522,14 L 526,18 L 522,22 Z" fill="#f6c177" fill-opacity="0.85"/>
+
+  <!-- Center 5-Petal Sakura Crest -->
+  <g transform="translate(500, 18)">
+    <use href="#miniPetal" fill="url(#sakuraTint)" transform="rotate(0)"/>
+    <use href="#miniPetal" fill="url(#sakuraTint)" transform="rotate(72)"/>
+    <use href="#miniPetal" fill="url(#sakuraTint)" transform="rotate(144)"/>
+    <use href="#miniPetal" fill="url(#sakuraTint)" transform="rotate(216)"/>
+    <use href="#miniPetal" fill="url(#sakuraTint)" transform="rotate(288)"/>
+    <circle cx="0" cy="0" r="2.6" fill="#f6c177"/>
+  </g>
+</svg>
