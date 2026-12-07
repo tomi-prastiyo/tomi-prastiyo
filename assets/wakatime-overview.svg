@@ -48,7 +48,7 @@
       <rect x="18" y="54" width="284" height="72" rx="12" fill="#13111c" stroke="#26233a" stroke-width="1.2"/>
       <rect x="18" y="54" width="4" height="72" rx="2" fill="#ff7eb3"/>
       <text x="34" y="75" class="mono" font-size="10.5" font-weight="700" fill="#ff7eb3" letter-spacing="0.8">TOTAL CODING TIME</text>
-      <text x="34" y="101" class="sans" font-size="19" font-weight="800" fill="#ffffff">2,339 hrs 16 mins</text>
+      <text x="34" y="101" class="sans" font-size="19" font-weight="800" fill="#ffffff">2,340 hrs 2 mins</text>
       <text x="34" y="118" class="mono" font-size="10.5" fill="#908caa">Across 47 tracked languages</text>
 
       <rect x="318" y="54" width="284" height="72" rx="12" fill="#13111c" stroke="#26233a" stroke-width="1.2"/>
@@ -60,8 +60,8 @@
       <rect x="618" y="54" width="284" height="72" rx="12" fill="#13111c" stroke="#26233a" stroke-width="1.2"/>
       <rect x="618" y="54" width="4" height="72" rx="2" fill="#f6c177"/>
       <text x="634" y="75" class="mono" font-size="10.5" font-weight="700" fill="#f6c177" letter-spacing="0.8">ACTIVE CODING DAYS</text>
-      <text x="634" y="101" class="sans" font-size="19" font-weight="800" fill="#ffffff">799 days</text>
-      <text x="634" y="118" class="mono" font-size="10.5" fill="#908caa">Out of 1,028 tracked days</text>
+      <text x="634" y="101" class="sans" font-size="19" font-weight="800" fill="#ffffff">801 days</text>
+      <text x="634" y="118" class="mono" font-size="10.5" fill="#908caa">Out of 1,033 tracked days</text>
     </g>
 
     <!-- Top 8 Languages Panel -->
@@ -73,27 +73,27 @@
       <text x="36" y="188" class="sans" font-size="12.5" font-weight="600" fill="#e0def4">Go</text>
       <rect x="148" y="179" width="496" height="10" rx="5" fill="#1f1d2e"/>
       <rect x="148" y="179" width="496.0" height="10" rx="5" fill="#9ccfd8"/>
-      <text x="822" y="188" text-anchor="end" class="mono" font-size="11.5" fill="#908caa">1,106 hrs 53 mins</text>
+      <text x="822" y="188" text-anchor="end" class="mono" font-size="11.5" fill="#908caa">1,107 hrs 34 mins</text>
       <text x="884" y="188" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#9ccfd8">47.3%</text>
     </g>
     <g>
       <text x="36" y="209" class="sans" font-size="12.5" font-weight="600" fill="#e0def4">JavaScript</text>
       <rect x="148" y="200" width="496" height="10" rx="5" fill="#1f1d2e"/>
-      <rect x="148" y="200" width="153.2" height="10" rx="5" fill="#f6c177"/>
+      <rect x="148" y="200" width="153.1" height="10" rx="5" fill="#f6c177"/>
       <text x="822" y="209" text-anchor="end" class="mono" font-size="11.5" fill="#908caa">341 hrs 53 mins</text>
       <text x="884" y="209" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#f6c177">14.6%</text>
     </g>
     <g>
       <text x="36" y="230" class="sans" font-size="12.5" font-weight="600" fill="#e0def4">Dart</text>
       <rect x="148" y="221" width="496" height="10" rx="5" fill="#1f1d2e"/>
-      <rect x="148" y="221" width="142.7" height="10" rx="5" fill="#7bd88f"/>
+      <rect x="148" y="221" width="142.5" height="10" rx="5" fill="#7bd88f"/>
       <text x="822" y="230" text-anchor="end" class="mono" font-size="11.5" fill="#908caa">318 hrs 16 mins</text>
       <text x="884" y="230" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#7bd88f">13.6%</text>
     </g>
     <g>
       <text x="36" y="251" class="sans" font-size="12.5" font-weight="600" fill="#e0def4">TypeScript</text>
       <rect x="148" y="242" width="496" height="10" rx="5" fill="#1f1d2e"/>
-      <rect x="148" y="242" width="115.3" height="10" rx="5" fill="#c4a7e7"/>
+      <rect x="148" y="242" width="115.2" height="10" rx="5" fill="#c4a7e7"/>
       <text x="822" y="251" text-anchor="end" class="mono" font-size="11.5" fill="#908caa">257 hrs 16 mins</text>
       <text x="884" y="251" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#c4a7e7">11.0%</text>
     </g>
@@ -107,8 +107,8 @@
     <g>
       <text x="36" y="293" class="sans" font-size="12.5" font-weight="600" fill="#e0def4">JSON</text>
       <rect x="148" y="284" width="496" height="10" rx="5" fill="#1f1d2e"/>
-      <rect x="148" y="284" width="17.7" height="10" rx="5" fill="#ebbcba"/>
-      <text x="822" y="293" text-anchor="end" class="mono" font-size="11.5" fill="#908caa">39 hrs 38 mins</text>
+      <rect x="148" y="284" width="17.8" height="10" rx="5" fill="#ebbcba"/>
+      <text x="822" y="293" text-anchor="end" class="mono" font-size="11.5" fill="#908caa">39 hrs 43 mins</text>
       <text x="884" y="293" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#ebbcba">1.7%</text>
     </g>
     <g>
@@ -128,7 +128,7 @@
 
     <!-- Footer Bar -->
     <text x="20" y="381" class="mono" font-size="11" fill="#908caa">✦ 47 languages tracked • Auto-synced via WakaTime public stats API</text>
-    <text x="900" y="381" text-anchor="end" class="mono" font-size="11" fill="#908caa">Updated 2026-12-02 UTC</text>
+    <text x="900" y="381" text-anchor="end" class="mono" font-size="11" fill="#908caa">Updated 2026-12-07 UTC</text>
   </g>
 
   <rect x="2" y="2" width="916" height="396" rx="16" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
